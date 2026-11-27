@@ -16,7 +16,7 @@ function Register() {
         }
         return ( 
             <>
-            <form onSubmit={handleSubmit(onsubmit1)}>
+            <form onSubmit={handleSubmit(onsubmit)}>
                 <label>Username</label><br/>
                 <input type="text" placeholder="Enter name"  {...register("name")}/><br/><br/>
                 <p>{errors.name?.message}</p>
