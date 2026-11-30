@@ -6,12 +6,20 @@ const app = express()
 app.use(cors())
 app.use(express.json())
 
-app.get("/api/get",(req,res)=>{
+app.get("/api/get", (req,res)=>{
     res.status(200).json({
-        sucess:true,message:"ok success"
+        success: true,
+        message:"ok success"
     })
 })
+const connectDB = require("./config/db")
+const dotenv = require("dotenv")
+dotenv.config()
+connectDB()
 
-app.listen(5000,()=>{
-    console.log("this server is running at port 5000")
+const userRoutes=require("./Routes/userRoutes")
+app.use("/api/users",userRoutes)
+
+app.listen(5001,()=>{
+    console.log("this is running at port 5001")
 })
