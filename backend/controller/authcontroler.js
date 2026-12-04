@@ -55,7 +55,7 @@ const registerUser = async(req, res) =>{
             success: false,
             message: "Registraiton failed",
             data: error
-        })
+         })
     }
 }
 const loginUser = async(req,res) =>{

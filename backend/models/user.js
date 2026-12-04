@@ -25,5 +25,4 @@ const userSchema = new mongoose.Schema({
         min: [18, "Flat must be minimum 2"]
     }
 })
-
 module.exports = mongoose.model("User", userSchema);

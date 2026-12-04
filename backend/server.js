@@ -20,7 +20,6 @@ const connectDB = require("./config/db")
 const dotenv = require("dotenv")
 dotenv.config()
 connectDB()
-
 const userRoutes=require("./Routes/userRoutes")
 app.use("/api/user",userRoutes)
 
