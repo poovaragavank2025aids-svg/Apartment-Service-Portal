@@ -23,8 +23,7 @@ const authmiddleware = async (req, res, next) => {
             token,
             process.env.JWT_SECRET
         );
-
-
+ 
         const user = await User.findById(decoded.id)
             .select("_id role");
 

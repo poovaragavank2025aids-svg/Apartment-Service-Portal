@@ -6,4 +6,4 @@ const errormiddleware = (err,req,res,next)=>{
         message:err.message || "internal server error"
     })
 }
-module.exports = errormiddleware
+module.exports = errormiddleware 
