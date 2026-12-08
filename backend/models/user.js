@@ -1,5 +1,4 @@
 const mongoose = require("mongoose");
-const mongoose = require("mongoose");
 const userSchema = new mongoose.Schema({
     adminname: {
         type: String,
@@ -23,6 +22,15 @@ const userSchema = new mongoose.Schema({
         type: Number,
         required: [true, "Flat is required"],
         min: [18, "Flat must be minimum 2"]
+    },
+    role:{
+        type: String,
+        default:"admin"
+    },
+    profilephotokey: {
+    type: String,
+    default: null
     }
+
 })
 module.exports = mongoose.model("User", userSchema);
